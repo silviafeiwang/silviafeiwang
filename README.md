@@ -1,6 +1,6 @@
 # Hello there! <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 
-![Boo the Commit Pet](commit-pet.svg?v=ade40627b854)
+![Boo the Commit Pet](commit-pet.svg?v=35c301b9ab00)
 
 <!--START_SECTION:waka-->
 
